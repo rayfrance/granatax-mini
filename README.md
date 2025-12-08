@@ -6,7 +6,7 @@ MVP de uma API de Gestão de Investimentos e Cálculo de Imposto de Renda, desen
 
 - **Backend:** Node.js, TypeScript, Express
 - **Database:** MongoDB (via Docker)
-- **AI Integration:** Google Gemini 1.5 (via Google Generative AI SDK)
+- **AI Integration:** Google Gemini 2.5 Pro (via Google Generative AI SDK)
 - **Docs:** Swagger/OpenAPI
 - **Architecture:** Multi-Tenant, Service-Oriented
 
